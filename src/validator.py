@@ -1,7 +1,7 @@
 import re
 import phonenumbers
 from validate_email_address import validate_email
-
+import pandas as pd
 class EmailValidator:
     def validate_email(self, email):
         """Validate email format and existence"""
